@@ -1,0 +1,97 @@
+/* --- Arrière-plan général (Page 1) --- */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: linear-gradient(135deg, #2c3e50 0%, #3f5873 40%, #ffffff 100%);
+    background-attachment: fixed;
+    color: #333;
+}
+
+/* --- Bandeau du haut --- */
+header {
+    width: 100%;
+    padding: 25px 0;
+    text-align: center;
+    background: #2c3e50;
+    color: white;
+    font-size: 27px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+}
+
+/* Sous-titre dans le bandeau */
+header span {
+    color: #f57c00;
+    font-weight: 700;
+}
+
+/* --- Contenu principal --- */
+.main-container {
+    max-width: 900px;
+    margin: 50px auto;
+    background: #ffffffd9;
+    backdrop-filter: blur(5px);
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 6px 35px rgba(0,0,0,0.2);
+}
+
+/* --- Titres --- */
+h1, h2 {
+    color: #f57c00;
+    margin-bottom: 12px;
+}
+
+/* --- Ligne décorative sous les titres --- */
+.section-title {
+    position: relative;
+    margin-bottom: 30px;
+}
+.section-title::after {
+    content: "";
+    width: 65px;
+    height: 4px;
+    background: #f57c00;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    border-radius: 3px;
+}
+
+/* --- Textes --- */
+p {
+    line-height: 1.6;
+    font-size: 17px;
+    margin-bottom: 18px;
+}
+
+/* --- Bouton --- */
+.btn-orange {
+    display: inline-block;
+    background: #f57c00;
+    padding: 12px 25px;
+    border-radius: 8px;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.20);
+    transition: 0.3s ease;
+}
+
+.btn-orange:hover {
+    background: #ff8a25;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+}
+
+/* --- Footer --- */
+footer {
+    text-align: center;
+    padding: 25px 0;
+    color: #2c3e50;
+    font-size: 14px;
+    margin-top: 50px;
+}

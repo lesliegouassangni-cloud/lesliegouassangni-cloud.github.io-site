@@ -1,0 +1,68 @@
+<style>
+    /* ------------------------------------------------------------------ */
+    /* NOUVEAUX STYLES HARMONISÉS */
+    /* ------------------------------------------------------------------ */
+
+    body {
+        margin: 0;
+        /* Utilisation du bleu-gris clair de notre palette */
+        background-color: #34495e; 
+    }
+
+    /* Le conteneur principal de l'en-tête */
+    .entete-container {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 10px 30px;
+        background-color: #34495e; /* Fond principal de l'en-tête */
+        color: white; /* Texte en blanc pour un bon contraste */
+        font-family: 'Arial', sans-serif;
+    }
+
+    /* Styles pour les images (logos) */
+    .entete-container img {
+        height: 60px;
+        width: auto; /* Pour éviter la déformation */
+        border-radius: 8px;
+        /* Ajouter un effet visuel discret (non statique) */
+        transition: transform 0.3s ease-in-out; 
+    }
+
+    /* Effet de survol sur les logos (interaction !) */
+    .entete-container img:hover {
+        transform: scale(1.05); /* Le logo grandit légèrement */
+        box-shadow: 0 0 15px rgba(230, 126, 34, 0.7); /* Ombre de la couleur d'accent */
+    }
+
+    /* Conteneur du titre central */
+    .titre-container {
+        text-align: center;
+        flex-grow: 1;
+        margin: 0 20px;
+    }
+
+    .titre {
+        font-size: 24px;
+        margin: 5px 0;
+        font-weight: bold;
+    }
+
+    /* Nom cliquable (Leslie GOUASSANGNI) */
+    .nom-cliquable {
+        font-size: 18px;
+        margin: 0;
+    }
+
+    .nom-cliquable a {
+        color: #e67e22; /* Utilisation de la couleur d'accent Orange */
+        text-decoration: none;
+        font-weight: bold;
+        transition: color 0.3s ease;
+    }
+
+    .nom-cliquable a:hover {
+        color: white; /* Changement de couleur au survol pour un effet anti-statique */
+        text-decoration: underline;
+    }
+</style>

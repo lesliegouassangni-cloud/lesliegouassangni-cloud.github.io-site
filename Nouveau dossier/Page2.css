@@ -1,0 +1,77 @@
+/* --- Styles de Base de la Page 2 --- */
+
+/* Définir une police moderne pour le contenu */
+body {
+    font-family: 'Arial', sans-serif; /* Remplacer par Roboto si vous l'avez */
+    line-height: 1.6; /* Augmenter l'espacement des lignes pour la lisibilité */
+    color: #2c3e50; /* Couleur de texte sombre */
+}
+
+/* Titre principal (BIENVENU SUR NOTRE SITE!) */
+h1 {
+    color: #e67e22; /* La couleur d'accent pour attirer l'œil */
+    text-align: center;
+    padding-bottom: 20px;
+    border-bottom: 3px solid #34495e; /* Soulignement élégant */
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    letter-spacing: 2px; /* Espacement des lettres pour un effet "design" */
+}
+
+/* Sous-titres (H2, H3, H4) */
+h2, h3, h4 {
+    color: #34495e; /* Couleur primaire pour la structure */
+    margin-top: 30px;
+    border-left: 5px solid #e67e22; /* Ajout d'une barre verticale "design" */
+    padding-left: 15px;
+    font-weight: 600;
+}
+
+/* Le paragraphe d'introduction */
+p:first-of-type {
+    font-size: 1.1em;
+    font-style: italic;
+    padding: 15px;
+    border: 1px dashed #e67e22; /* Encadrer légèrement le message d'accueil */
+    background-color: #fffaeb; /* Léger fond pour le faire ressortir */
+}
+
+/* --- Mise en forme de la citation (blockquote) --- */
+
+blockquote {
+    background-color: #ecf0f1; /* Fond gris très clair (effet papier) */
+    margin: 40px 0; /* Espacement autour du bloc */
+    padding: 25px;
+    border-left: 8px solid #e67e22; /* Barre d'accent forte sur la gauche */
+    font-style: italic;
+    border-radius: 5px; /* Coins légèrement arrondis */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Ombre subtile (NON STATIQUE !) */
+}
+
+/* Style spécifique au texte de la citation */
+blockquote p {
+    font-size: 1.1em;
+    color: #34495e; /* Utiliser la couleur primaire pour le texte du bloc */
+    margin: 0;
+}
+
+/* Style pour la balise <q> (la citation de Neil Armstrong) */
+q {
+    font-style: italic;
+    color: #e67e22; /* Mettre la citation en couleur d'accent */
+    quotes: "« " " »"; /* Définir des guillemets français */
+}
+
+/* --- Styles des éléments spéciaux --- */
+
+/* Mettre en valeur le mot "Le xhtml ?" */
+em {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+/* Le point p1 (p1) */
+sup, sub {
+    color: #34495e;
+    font-weight: bold;
+}

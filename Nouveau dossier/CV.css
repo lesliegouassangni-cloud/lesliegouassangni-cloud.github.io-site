@@ -1,0 +1,185 @@
+/* ------------------------------------------------------------------ */
+/* STYLES DE BASE ET STRUCTURE GENERALE DU CV */
+/* ------------------------------------------------------------------ */
+
+body {
+    font-family: 'Montserrat', sans-serif; /* Police moderne et pro */
+    background-color: #f4f4f4; /* Fond gris très clair (cohérence) */
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+
+#cv-container {
+    display: flex; /* Active la structure en deux colonnes */
+    max-width: 1000px; /* Taille maximale d'un CV professionnel */
+    margin: 40px auto; /* Centrage et espacement */
+    
+    /* Effet anti-statique : L'ombre prononcée sur le CV entier */
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1); 
+    border-radius: 10px;
+    overflow: hidden; /* Important pour que l'ombre s'applique bien */
+    background-color: white;
+}
+
+/* ------------------------------------------------------------------ */
+/* BARRE LATÉRALE (ASIDE) : CÔTÉ COULEUR */
+/* ------------------------------------------------------------------ */
+
+#sidebar {
+    width: 35%; /* Taille de la colonne latérale */
+    /* Couleur primaire du site pour la barre latérale */
+    background-color: #34495e; 
+    color: white;
+    padding: 30px;
+}
+
+/* Photo/Icône de profil (anti-statique) */
+#profile-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+    /* Cercle d'accentuation en Orange */
+    background-color: #e67e22; 
+    width: 80px;
+    height: 80px;
+    line-height: 80px; /* Centrer l'icône */
+    border-radius: 50%; /* Cercle */
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+#sidebar h1 {
+    font-size: 1.8em;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    color: #ffffff; /* Texte en blanc */
+}
+
+#sidebar h2 {
+    font-size: 1em;
+    font-weight: 400;
+    color: #ecf0f1; /* Gris clair */
+    border-bottom: 2px solid #e67e22; /* Ligne d'accentuation Orange */
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+#sidebar h3 {
+    /* Titres de section (CONTACT, COMPÉTENCES, etc.) */
+    color: #e67e22; /* Couleur d'accent Orange */
+    font-size: 1.1em;
+    margin-top: 30px;
+    text-transform: uppercase;
+}
+
+/* Compétences (avec effet anti-statique) */
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+.skills li {
+    background-color: #4a688b; /* Fond légèrement plus clair */
+    padding: 5px 10px;
+    margin-bottom: 8px;
+    border-radius: 4px;
+    font-size: 0.9em;
+    transition: background-color 0.3s ease;
+}
+
+/* Effet anti-statique sur les compétences au survol ! */
+.skills li:hover {
+    background-color: #e67e22; /* Le jeton devient Orange au survol */
+    transform: translateX(5px); /* Léger déplacement vers la droite */
+}
+
+/* ------------------------------------------------------------------ */
+/* CONTENU PRINCIPAL (MAIN) : CÔTÉ CLAIR */
+/* ------------------------------------------------------------------ */
+
+#main-content {
+    width: 65%;
+    padding: 30px;
+    color: #2c3e50;
+}
+
+#main-content h2 {
+    /* Titres de section (PROFIL, EXPÉRIENCES, FORMATION) */
+    font-size: 1.6em;
+    text-transform: uppercase;
+    color: #34495e; /* Bleu-Gris */
+    border-bottom: 3px solid #e67e22; /* Ligne d'accentuation Orange */
+    padding-bottom: 8px;
+    margin-bottom: 20px;
+    margin-top: 30px;
+}
+
+/* Éléments de formation et expérience */
+.job-item, .course-item {
+    margin-bottom: 25px;
+    border-left: 4px solid #bdc3c7; /* Ligne verticale de séparation */
+    padding-left: 15px;
+}
+
+.job-item h3, .course-item h3 {
+    color: #e67e22; /* Titre du poste/diplôme en Orange */
+    margin-bottom: 5px;
+}
+
+.institution, .date {
+    font-style: italic;
+    color: #7f8c8d;
+    font-size: 0.9em;
+}
+
+/* Liste à puces des tâches */
+.job-item ul {
+    margin-top: 8px;
+    padding-left: 20px;
+    list-style: disc; /* Puces classiques */
+}
+.job-item li {
+    margin-bottom: 5px;
+}
+
+/* ------------------------------------------------------------------ */
+/* MEDIA QUERIES (DESIGN RESPONSIVE - NON STATIQUE PARTIE 2) */
+/* ------------------------------------------------------------------ */
+
+/* Rend le CV en une seule colonne sur les petits écrans (téléphones) */
+@media (max-width: 768px) {
+    #cv-container {
+        flex-direction: column;
+        margin: 20px;
+    }
+    #sidebar, #main-content {
+        width: 100%;
+        padding: 20px;
+    }
+    #sidebar {
+        text-align: center;
+    }
+    #profile-icon {
+        margin: 0 auto 15px auto; /* Centrage de l'icône */
+    }
+}
+
+
+
+/* --- Style pour l'image de profil (à ajouter dans CV.css) --- */
+
+#profile-picture {
+    /* 1. Dimensions */
+    width: 120px;
+    height: 120px;
+    
+    /* 2. Forme et ajustement */
+    object-fit: cover; /* Assure que l'image couvre l'espace sans être déformée */
+    border-radius: 50%; /* Rend l'image parfaitement ronde */
+    
+    /* 3. Marge et positionnement (pour la séparer du texte) */
+    margin: 0 auto 15px auto; /* Centre l'image horizontalement et ajoute une marge en bas */
+    display: block; /* Nécessaire pour centrer l'élément <img> */
+    
+    /* Optionnel : ajouter une petite bordure pour la faire ressortir */
+    border: 3px solid #ffffff; 
+}

@@ -1,0 +1,110 @@
+/* Réinitialisation de base */
+body {
+    font-family: 'Montserrat', sans-serif; /* Utilise la police importée */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Fond léger */
+}
+
+/* Conteneur principal du CV */
+#cv-container {
+    display: flex; /* Active la disposition flexible (pour les colonnes) */
+    width: 900px; /* Largeur idéale pour un CV à imprimer ou visualiser */
+    margin: 40px auto; /* Centre le CV sur la page */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1); /* Petite ombre portée */
+    background-color: white;
+    min-height: 1200px; /* Minimum pour l'affichage écran */
+}
+
+/* Colonne Latérale (Sidebar) */
+#sidebar {
+    width: 35%; /* La colonne latérale prend 35% de la largeur */
+    background-color: #f7f7f7; /* Couleur légèrement différente pour le côté */
+    padding: 30px 20px;
+    color: #333;
+    box-sizing: border-box; /* Inclusion du padding dans la largeur totale */
+}
+
+/* Colonne Principale */
+#main-content {
+    width: 65%; /* La colonne principale prend 65% de la largeur */
+    padding: 30px 40px;
+    box-sizing: border-box;
+}
+
+/* Styles des titres principaux */
+h1 {
+    font-size: 2em;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+h2 {
+    font-size: 1.2em;
+    color: #007BFF; /* Couleur d'accentuation (Bleu) */
+    text-transform: uppercase;
+    margin-top: 0;
+    border-bottom: 2px solid #007BFF;
+    padding-bottom: 5px;
+    margin-bottom: 15px;
+}
+
+/* Styles des sous-titres de sections */
+h3 {
+    font-size: 1em;
+    color: #333;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+/* Style de la section "Profil" (en haut à gauche) */
+.header-section {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Style de l'icône/image de profil */
+#profile-icon {
+    font-size: 4em;
+    width: 100px;
+    height: 100px;
+    border: 3px solid #007BFF;
+    border-radius: 50%;
+    margin: 0 auto 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: white;
+}
+
+/* Amélioration de la lisibilité des sections principales */
+.job-item, .course-item {
+    margin-bottom: 20px;
+}
+
+.job-item h3, .course-item h3 {
+    color: #007BFF;
+    margin-top: 0;
+}
+
+.date {
+    font-style: italic;
+    color: #666;
+    margin-top: -10px;
+    margin-bottom: 10px;
+}
+
+/* Liste de compétences/expériences */
+.skills ul, .experience ul {
+    list-style: none; /* Supprime les puces par défaut */
+    padding-left: 0;
+}
+
+.skills ul li {
+    background: #e9e9e9; /* Fond léger pour chaque compétence */
+    padding: 5px 10px;
+    margin: 5px 0;
+    border-radius: 3px;
+    display: inline-block; /* Pour les aligner comme des "tags" */
+}

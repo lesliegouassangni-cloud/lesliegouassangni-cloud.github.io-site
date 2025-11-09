@@ -1,0 +1,203 @@
+{
+	"auto_complete":
+	{
+		"selected_items":
+		[
+			[
+				"req",
+				"req_insert"
+			]
+		]
+	},
+	"buffers":
+	[
+	],
+	"build_system": "",
+	"build_system_choices":
+	[
+	],
+	"build_varint": "",
+	"command_palette":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"console":
+	{
+		"height": 0.0,
+		"history":
+		[
+		]
+	},
+	"distraction_free":
+	{
+		"menu_visible": true,
+		"show_minimap": false,
+		"show_open_files": false,
+		"show_tabs": false,
+		"side_bar_visible": false,
+		"status_bar_visible": false
+	},
+	"file_history":
+	[
+		"/C/Users/lesli/OneDrive/Bureau/Nouveau dossier/Page3.html",
+		"/C/Users/lesli/OneDrive/Bureau/Nouveau dossier/Page2 .html",
+		"/C/Users/lesli/OneDrive/Bureau/Nouveau dossier/Page1.html",
+		"/C/xampp/htdocs/Exo_projet/connexion.php",
+		"/C/xampp/htdocs/Exo_projet/fonction.php",
+		"/C/xampp/htdocs/index.php",
+		"/C/xampp/htdocs/Exo_projet/profil.php",
+		"/C/xampp/htdocs/Exo_projet/inscription.php",
+		"/C/Users/lesli/AppData/Local/Temp/03d81c89-0636-463f-a2c8-2299d5ad8e3c_Exo_projet_041509[1].zip.e3c/Exo_projet/connexion.php",
+		"/C/Users/lesli/AppData/Local/Temp/5f1e6f1f-f9d8-4121-8aeb-96a3e79d37ea_Exo_projet_041509[1].zip.7ea/Exo_projet/inscription.php",
+		"/C/Users/lesli/AppData/Local/Temp/c36abbe5-eef8-48f0-891b-c00e92e0e188_Exo_projet_041509[1].zip.188/Exo_projet/profil.php",
+		"/C/Users/lesli/AppData/Local/Temp/db74afcd-b37a-4e8b-83ce-b0f581a43be2_Exo_projet_041509[1].zip.be2/Exo_projet/fonction.php",
+		"/C/xampp/htdocs/Exo_projet/Oursmotos.php",
+		"/C/xampp/htdocs/PHP/GOUASSANGNI _Leslie/ajout_produit.php",
+		"/C/xampp/htdocs/PHP/GOUASSANGNI _Leslie/calcul_age.php",
+		"/C/xampp/htdocs/PHP/GOUASSANGNI _Leslie/liste_produit.php",
+		"/C/Users/lesli/AppData/Local/Temp/6ef10221-99be-422e-87e0-d057bb3ef7cb_Exo_projet.zip.7cb/Exo_projet/profil.html",
+		"/C/xampp/htdocs/PHP/TP1/Formulaire.php",
+		"/C/xampp/htdocs/PHP/TP1/index.php",
+		"/C/xampp/htdocs/PHP/TP1/traitement_form.php",
+		"/C/xampp/htdocs/PHP/TP1/Exercice2.php",
+		"/C/xampp/htdocs/PHP/TP1/Exercice1.php",
+		"/C/xampp/htdocs/PHP/TP1/Exercice3.php",
+		"/C/xampp/htdocs/PHP/TP1/Page1.php",
+		"/C/xampp/htdocs/PHP/TP1/Page3.php",
+		"/C/xampp/htdocs/PHP/TP1/Page2.php",
+		"/C/xampp/htdocs/PHP/TP1/connect_db.php",
+		"/C/xampp/htdocs/PHP/TP 1/Exercice 1",
+		"/C/xampp/htdocs/PHP/TP 1/EXERCICE 3",
+		"/C/xampp/htdocs/PHP/TP 1/Exercice 2",
+		"/C/xampp/htdocs/PHP/TP 1/Page 3.php",
+		"/C/xampp/htdocs/PHP/TP 1/Page 2.php",
+		"/C/xampp/htdocs/PHP/TP 1/Page 1.php"
+	],
+	"find":
+	{
+		"height": 27.0
+	},
+	"find_in_files":
+	{
+		"height": 101.0,
+		"where_history":
+		[
+		]
+	},
+	"find_state":
+	{
+		"case_sensitive": false,
+		"find_history":
+		[
+		],
+		"highlight": true,
+		"in_selection": false,
+		"preserve_case": false,
+		"regex": false,
+		"replace_history":
+		[
+		],
+		"reverse": false,
+		"scrollbar_highlights": true,
+		"show_context": true,
+		"use_buffer2": true,
+		"use_gitignore": true,
+		"whole_word": false,
+		"wrap": true
+	},
+	"groups":
+	[
+		{
+			"sheets":
+			[
+			]
+		}
+	],
+	"incremental_find":
+	{
+		"height": 27.0
+	},
+	"input":
+	{
+		"height": 39.0
+	},
+	"layout":
+	{
+		"cells":
+		[
+			[
+				0,
+				0,
+				1,
+				1
+			]
+		],
+		"cols":
+		[
+			0.0,
+			1.0
+		],
+		"rows":
+		[
+			0.0,
+			1.0
+		]
+	},
+	"menu_visible": true,
+	"output.find_results":
+	{
+		"height": 0.0
+	},
+	"pinned_build_system": "",
+	"project": "Page2 .sublime-project",
+	"replace":
+	{
+		"height": 50.0
+	},
+	"save_all_on_build": true,
+	"select_file":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_project":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"select_symbol":
+	{
+		"height": 0.0,
+		"last_filter": "",
+		"selected_items":
+		[
+		],
+		"width": 0.0
+	},
+	"selected_group": 0,
+	"settings":
+	{
+	},
+	"show_minimap": true,
+	"show_open_files": false,
+	"show_tabs": true,
+	"side_bar_visible": true,
+	"side_bar_width": 169.0,
+	"status_bar_visible": true,
+	"template_settings":
+	{
+	}
+}

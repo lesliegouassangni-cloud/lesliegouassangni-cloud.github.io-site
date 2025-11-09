@@ -1,0 +1,42 @@
+/* Couleurs */
+:root {
+    --primary: #F4A261;      /* Orange doux */
+    --secondary: #2A9D8F;    /* Ta deuxième couleur (exemple) */
+    --background: #F7F7F7;
+    --text: #333;
+}
+
+/* Général */
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: white;
+    padding: 20px;
+    border-bottom: 3px solid var(--primary);
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--secondary);
+}
+
+/* Sections */
+section {
+    background: white;
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+h2 {
+    color: var(--secondary);
+    border-left: 5px solid var(--primary);
+    padding-left: 10px;
+}

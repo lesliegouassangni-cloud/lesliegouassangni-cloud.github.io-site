@@ -1,0 +1,59 @@
+/* Listes à puces non ordonnées */
+.cercle
+{
+list-style-type: circle;
+}
+.carre
+{
+list-style-type: square;
+}
+.rien
+{
+list-style-type: none;
+}
+
+.commence_a_zero
+{
+list-style-type: decimal-leading-zero;
+}
+.lettres_minuscules
+{
+list-style-type: lower-alpha;
+}
+.chiffres_romains
+{
+list-style-type: upper-roman;
+}
+.lettres_grecques
+{
+list-style-type: lower-greek;
+}
+/* Quelques styles supplémentaires juste pour la présentation
+En plus ça vous fait quelques rappels ;o) */
+h2
+{
+text-indent: 20px;
+font-family: Arial, Verdana, "Times New Roman", serif;
+}
+em
+{
+background-color: yellow;
+}
+strong
+{
+color: red;
+}
+
+table {
+    width: 500px; 
+    margin-left: 0;
+    margin-right: auto;
+    border: 1px solid black; 
+    border-collapse: collapse; 
+}
+
+th, td {
+    border: 1px solid black; 
+    padding: 8px;
+    text-align: left;
+}

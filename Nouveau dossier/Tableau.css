@@ -1,0 +1,78 @@
+<style>
+    /* Styles de base de la page (pour la cohérence) */
+    body {
+        font-family: 'Arial', sans-serif;
+        color: #2c3e50;
+        background-color: #f4f4f4; /* Fond Gris très clair */
+    }
+
+    /* Titres des tableaux */
+    h2 {
+        color: #34495e; /* Bleu-Gris */
+        border-bottom: 2px solid #e67e22; /* Soulignement Orange */
+        padding-bottom: 5px;
+        margin-top: 30px;
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* STYLE DES TABLEAUX (ANTI-STATIQUE) */
+    /* ------------------------------------------------------------------ */
+
+    table {
+        width: 100%; /* Le tableau prend toute la largeur du conteneur */
+        border-collapse: collapse;
+        margin-bottom: 30px;
+        /* Ajout d'une ombre pour un effet de carte (Non Statique !) */
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); 
+        border-radius: 8px; /* Coins arrondis pour la modernité */
+        overflow: hidden; /* Important pour que l'ombre et les coins fonctionnent */
+    }
+    
+    /* Style par défaut des cellules */
+    th, td {
+        border: 1px solid #bdc3c7; /* Bordure très fine et claire */
+        padding: 12px 15px; /* Espacement généreux */
+        text-align: center;
+        transition: background-color 0.3s ease; /* TRÈS IMPORTANT : transition fluide */
+    }
+
+    /* Style de l'en-tête de colonne (première ligne) ou des cellules colspan/rowspan pour la distinction */
+    table tr:first-child td {
+        background-color: #34495e; /* Fond Bleu-Gris */
+        color: white;
+        font-weight: bold;
+        letter-spacing: 0.5px;
+    }
+
+    /* Lignes impaires pour l'effet "Zebra" (lisibilité) */
+    table tr:nth-child(odd) {
+        background-color: #ecf0f1; /* Gris clair */
+    }
+
+    /* Lignes paires */
+    table tr:nth-child(even) {
+        background-color: #ffffff; /* Blanc */
+    }
+
+    /* ------------------------------------------------------------------ */
+    /* EFFET ANTI-STATIQUE : Ligne Réactive */
+    /* ------------------------------------------------------------------ */
+
+    /* Quand on passe la souris sur la ligne entière */
+    table tr:not(:first-child):hover {
+        background-color: #e67e22; /* Changement du fond à la couleur d'accent (Orange) */
+        color: white;
+        transform: scale(1.005); /* Léger zoom sur la ligne */
+        cursor: pointer;
+    }
+    
+    /* Réajuster les couleurs de texte spécifiques que vous aviez */
+    .highlight-red {
+        color: #e74c3c !important; /* Rouge pour l'accentuation */
+        font-weight: bold;
+    }
+    .highlight-green {
+        color: #27ae60 !important; /* Vert pour l'accentuation */
+        font-weight: bold;
+    }
+</style>

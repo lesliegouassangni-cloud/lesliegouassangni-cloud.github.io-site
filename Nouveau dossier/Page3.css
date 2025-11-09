@@ -1,0 +1,128 @@
+/* ------------------------------------------------------------------ */
+/* STYLES DE BASE ET MISE EN PAGE DU CONTENU */
+/* ------------------------------------------------------------------ */
+
+body {
+    font-family: 'Arial', sans-serif;
+    color: #2c3e50; /* Texte sombre pour la lisibilité */
+    background-color: #f4f4f4; /* Fond Gris très clair (cohérence) */
+    padding: 20px 40px; /* Espace généreux autour du contenu */
+    margin: 0;
+}
+
+/* Les titres de section (I, II, III, IV) */
+h2 {
+    color: #34495e; /* Bleu-Gris */
+    border-bottom: 3px solid #e67e22; /* Ligne d'accentuation Orange */
+    padding-bottom: 10px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* La ligne de séparation (<hr>) - la rendre plus discrète et chic */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #bdc3c7;
+    margin: 40px 0;
+}
+
+/* ------------------------------------------------------------------ */
+/* STYLE DES INFORMATIONS PERSONNELLES (Section I) */
+/* ------------------------------------------------------------------ */
+
+/* Liste d'informations */
+section:first-of-type ul {
+    list-style: none;
+    padding: 0;
+    display: flex; /* Utiliser flexbox pour mettre les infos sur une ligne ou bien agencées */
+    flex-wrap: wrap;
+    gap: 15px; /* Espace entre les éléments */
+    justify-content: center; /* Centrer les informations */
+}
+
+/* Liens d'informations (GOUASSANGNI, +229...) */
+section:first-of-type ul li a {
+    text-decoration: none;
+    color: #34495e; /* Couleur principale */
+    background-color: #ecf0f1; /* Fond gris très clair */
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    /* Anti-statique : Transition pour l'effet de survol */
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+/* Effet anti-statique : Réaction au survol des informations */
+section:first-of-type ul li a:hover {
+    background-color: #e67e22; /* Changement du fond à la couleur d'accent Orange */
+    color: white;
+    transform: translateY(-2px); /* Léger soulèvement du bouton */
+}
+
+/* La photo de profil */
+section:first-of-type img {
+    display: block;
+    margin: 20px auto 10px auto;
+    border-radius: 50%; /* Rendre la photo ronde */
+    border: 5px solid #e67e22; /* Cadre de la couleur d'accent */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15); /* Ombre pour la profondeur */
+    transition: transform 0.5s ease;
+}
+section:first-of-type img:hover {
+    transform: scale(1.05) rotate(2deg); /* Effet anti-statique sur la photo */
+}
+
+/* ------------------------------------------------------------------ */
+/* STYLE DES LISTES (Formations et Loisirs) */
+/* ------------------------------------------------------------------ */
+
+/* Liste ordonnée (Formations) */
+section:nth-of-type(2) ol {
+    list-style-type: decimal-leading-zero; /* 01, 02, 03... look plus chic */
+    padding-left: 40px;
+}
+section:nth-of-type(2) ol li {
+    font-size: 1.1em;
+    margin-bottom: 10px;
+    color: #34495e;
+}
+
+/* Liste non ordonnée (Loisirs) */
+section:nth-of-type(3) ul {
+    list-style: none; /* Enlever les puces par défaut */
+    padding: 0;
+    display: flex; /* Afficher les loisirs sous forme de 'tags' */
+    flex-wrap: wrap;
+    gap: 10px;
+}
+section:nth-of-type(3) ul li {
+    background-color: #e67e22; /* Fond Orange */
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px; /* Coins très arrondis (effet tag/jeton) */
+    font-size: 0.9em;
+    font-weight: bold;
+    /* Anti-statique : Légère ombre sur les tags */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); 
+    transition: opacity 0.3s ease;
+}
+section:nth-of-type(3) ul li:hover {
+    opacity: 0.8; /* Diminuer légèrement l'opacité au survol */
+}
+
+/* ------------------------------------------------------------------ */
+/* STYLE DE LA SITUATION PROFESSIONNELLE (Section IV) */
+/* ------------------------------------------------------------------ */
+
+#x p {
+    font-size: 1.05em;
+    line-height: 2; /* Augmenter l'espacement entre les lignes (anti-statique, plus agréable) */
+    text-align: justify; /* Aligner le texte des deux côtés pour un look pro */
+    padding: 15px 0;
+    border-left: 4px solid #34495e; /* Ligne verticale chic */
+    padding-left: 20px;
+    background-color: #ffffff; /* Petit fond blanc pour encadrer le texte */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}

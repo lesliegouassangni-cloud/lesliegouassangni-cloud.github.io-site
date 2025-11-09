@@ -1,0 +1,72 @@
+<style>
+    /* ------------------------------------------------------------------ */
+    /* NOUVEAUX STYLES DE MENU HARMONISÉS (Bleu-Gris / Orange) */
+    /* ------------------------------------------------------------------ */
+
+    body {
+        margin: 0;
+        padding: 0;
+        /* Fond du menu : Utilisez la couleur sombre (Bleu-Gris) */
+        background-color: #34495e; 
+        font-family: 'Roboto', Arial, sans-serif; /* Police cohérente */
+        color: white; 
+    }
+
+    ul {
+        list-style-type: none;
+        margin: 0;
+        /* Padding en haut et en bas uniquement */
+        padding: 20px 0; 
+    }
+
+    li {
+        /* Espacement entre les boutons */
+        margin-bottom: 5px; 
+    }
+
+    /* Style du bouton de navigation */
+    a {
+        display: block;
+        text-decoration: none;
+        color: white; /* Texte blanc sur fond sombre */
+        
+        /* Couleur par défaut d'un élément du menu : un bleu-gris légèrement plus clair */
+        background-color: #3e5672; 
+        
+        /* Padding horizontal et vertical généreux */
+        padding: 12px 20px; 
+        border-radius: 0; /* Supprimer les coins arrondis pour un look plus "pro" et moderne */
+        text-align: left; /* Aligner le texte à gauche */
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        
+        /* TRÈS IMPORTANT : Ajout de la transition pour un effet anti-statique fluide */
+        transition: background-color 0.3s ease, color 0.3s ease, padding 0.3s ease;
+        /* Ombre subtile pour séparer les boutons */
+        box-shadow: 0 1px 0 rgba(255, 255, 255, 0.1) inset; 
+    }
+    
+    /* ------------------------------------------------------------------ */
+    /* EFFETS ANTI-STATIQUES ET CHICS (HOVER & ACTIVE) */
+    /* ------------------------------------------------------------------ */
+
+    /* Effet de survol (Non Statique !) */
+    a:hover {
+        /* Changement du fond à la couleur d'accent (Orange) */
+        background-color: #e67e22; 
+        color: #ffffff;
+        /* Optionnel : Légère modification du padding pour un effet de "pop" */
+        padding-left: 25px; 
+        cursor: pointer;
+    }
+
+    /* Optionnel : Style pour le bouton actif (à appliquer manuellement sur la page en cours) */
+    /* Si vous êtes sur Page2, ajoutez class="active" à son <a> */
+    /*
+    a.active {
+        background-color: #e67e22; 
+        color: white;
+        font-weight: bold;
+    }
+    */
+</style>

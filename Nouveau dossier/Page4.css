@@ -1,0 +1,92 @@
+/* --- Style de la "Carte" principale de la Page 4 --- */
+.list-demonstration {
+    background-color: white;
+    max-width: 1000px; /* Plus large pour accueillir toutes les démos */
+    margin: 30px auto; 
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); /* L'effet anti-statique */
+}
+
+/* Les titres H1 et H2 suivent le style des autres pages */
+.list-demonstration h1 {
+    color: #e67e22;
+    text-align: center;
+    border-bottom: 3px solid #34495e;
+    padding-bottom: 15px;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+}
+
+.list-demonstration h2 {
+    color: #34495e;
+    border-left: 5px solid #e67e22;
+    padding-left: 15px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+/* --- Style Général des Éléments de Liste (Non Statique) --- */
+ul li, ol li {
+    /* Mettre de l'espace autour de chaque élément de liste */
+    padding: 10px 15px;
+    margin-bottom: 6px;
+    background-color: #fafafa; /* Très léger fond */
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* Effet de Survol Clé (NON STATIQUE) */
+ul li:hover, ol li:hover {
+    background-color: #f0f0f0; /* Changement de couleur */
+    transform: translateX(5px); /* Décalage subtil vers la droite */
+    cursor: pointer;
+}
+
+/* --- Style spécifique aux puces (UL) --- */
+
+/* Appliquer des puces personnalisées via CSS (non compatible avec tous les types de puces) */
+ul {
+    list-style-type: none; /* Cache les puces par défaut */
+    padding-left: 0;
+}
+
+/* Utilisation de "before" pour styliser la puce */
+ul li::before {
+    content: "•"; /* Utiliser un point customisé (ou votre puce préférée) */
+    color: #e67e22; /* Mettre la puce en couleur d'accent ! */
+    font-weight: bold;
+    display: inline-block; 
+    width: 1em;
+    margin-left: -1em; /* Tirer la puce vers la gauche */
+}
+
+/* Les listes UL qui ont déjà des classes spécifiques (carre, cercle) */
+/* Elles vont garder leur style de puce natif mais auront un meilleur espacement */
+ul.carre { list-style-type: square; padding-left: 40px; }
+ul.cercle { list-style-type: circle; padding-left: 40px; }
+ul.rien { list-style-type: none; padding-left: 0; }
+
+
+/* --- Style spécifique aux numéros (OL) --- */
+
+ol {
+    padding-left: 20px; /* Conserver l'indentation pour les numéros */
+}
+
+/* Accentuer le numéro en couleur d'accent */
+ol li {
+    /* Nous ne pouvons pas facilement styliser le numéro seul, 
+       mais le style des "li" rendra l'ensemble moderne. */
+    list-style-position: inside; /* Rapproche le numéro du texte */
+    padding-left: 5px;
+}
+
+/* Pour le texte descriptif au-dessus des listes */
+.list-demonstration p {
+    font-style: italic;
+    color: #555;
+    margin-bottom: 10px;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 5px;
+}

@@ -1,0 +1,110 @@
+/* --- Style de la Carte du Formulaire (Cohérence) --- */
+.form-container {
+    background-color: white;
+    max-width: 700px; 
+    margin: 30px auto; 
+    padding: 30px 40px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15); /* Ombre plus prononcée */
+}
+
+.form-container h1 {
+    /* Style de titre cohérent */
+    color: #e67e22; 
+    border-bottom: 3px solid #34495e;
+    text-align: center;
+    padding-bottom: 15px;
+    margin-bottom: 30px;
+}
+
+/* --- Style des Fieldsets (Sections du Formulaire) --- */
+fieldset {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 25px;
+    border-radius: 6px;
+    background-color: #f9f9f9; /* Léger fond pour distinguer les sections */
+}
+
+legend {
+    font-weight: bold;
+    color: #34495e;
+    font-size: 1.1em;
+    padding: 0 10px;
+    /* Petit effet de décalage pour la légende */
+    margin-left: -10px; 
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+/* --- Style des Champs de Saisie (Input/Textarea/Select) --- */
+
+input[type="text"], textarea, select {
+    width: 100%; /* Occupe toute la largeur disponible */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* S'assure que padding/border sont inclus dans la largeur */
+    font-size: 1em;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Transition pour l'effet NON STATIQUE */
+}
+
+/* EFFET DE FOCUS (Clé pour l'anti-statique !) */
+input[type="text"]:focus, textarea:focus, select:focus {
+    border-color: #e67e22; /* Bordure en couleur d'accent au focus */
+    box-shadow: 0 0 5px rgba(230, 126, 34, 0.5); /* Ombre lumineuse */
+    outline: none; /* Enlève la bordure bleue/noire par défaut du navigateur */
+}
+
+textarea {
+    resize: vertical; /* Permet uniquement le redimensionnement vertical */
+}
+
+/* --- Style des Boutons (Submit/Reset) --- */
+
+.form-actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.submit-button, .reset-button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin: 0 10px;
+}
+
+.submit-button {
+    background-color: #e67e22; /* Couleur d'accent pour l'action principale */
+    color: white;
+}
+
+.submit-button:hover {
+    background-color: #f1c40f; 
+    transform: translateY(-2px); /* Bouton monte légèrement au survol */
+}
+
+.reset-button {
+    background-color: #bdc3c7; /* Couleur grise neutre pour le reset */
+    color: #333;
+}
+
+.reset-button:hover {
+    background-color: #a0a0a0;
+}
+
+/* --- Style des Checkbox et Radio (Moins de design possible via CSS, mais on peut styler le label) --- */
+
+.checkbox-group label, .radio-group label {
+    margin-left: 5px;
+    cursor: pointer;
+}
+
+.checkbox-group label:hover, .radio-group label:hover {
+    color: #e67e22; /* Le texte du label change de couleur au survol */
+}
